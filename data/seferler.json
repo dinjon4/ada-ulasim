@@ -1,7 +1,7 @@
 {
- "son_kontrol": "2026-11-25T08:50:24+03:00",
+ "son_kontrol": "2026-12-02T21:48:19+03:00",
  "son_degisiklik": "2026-11-11T23:02:15+03:00",
- "guncelleme": "2026-11-25T08:50:24+03:00",
+ "guncelleme": "2026-12-02T21:48:19+03:00",
  "kaynaklar": {
   "sehirhatlari-maltepe": {
    "durum": "hata",
@@ -31,37 +31,37 @@
    "durum": "ok",
    "sefer": 23,
    "url": "https://mavimarmara.net/tarifeler/bostanci-buyukada/",
-   "son_basari": "2026-11-25T08:50:24+03:00"
+   "son_basari": "2026-12-02T21:48:19+03:00"
   },
   "mavimarmara-buyukada-bostanci": {
    "durum": "ok",
    "sefer": 24,
    "url": "https://mavimarmara.net/tarifeler/buyukada-bostanci/",
-   "son_basari": "2026-11-25T08:50:24+03:00"
+   "son_basari": "2026-12-02T21:48:19+03:00"
   },
   "mavimarmara-kabatas-buyukada": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/kabatas-buyukada/",
-   "son_basari": "2026-11-25T08:50:24+03:00"
+   "son_basari": "2026-12-02T21:48:19+03:00"
   },
   "mavimarmara-buyukada-kabatas": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/buyukada-kabatas/",
-   "son_basari": "2026-11-25T08:50:24+03:00"
+   "son_basari": "2026-12-02T21:48:19+03:00"
   },
   "prenstur": {
    "durum": "ok",
    "sefer": 114,
    "url": "https://www.prenstur.net/index3e95.html?option=com_content&view=article&id=75&Itemid=477",
-   "son_basari": "2026-11-25T08:50:24+03:00",
+   "son_basari": "2026-12-02T21:48:19+03:00",
    "degisti": true,
    "uyari": "Prenstur tarifesi değişti: 2026-2027-kis-tarifesi.jpeg aynı adla güncellenmiş (sha256 farklı)"
   },
   "tatiller": {
    "durum": "ok",
-   "son_basari": "2026-11-25T08:50:24+03:00",
+   "son_basari": "2026-12-02T21:48:19+03:00",
    "sefer": 27,
    "url": "https://date.nager.at/api/v3/PublicHolidays/2026/TR"
   }
