@@ -1,67 +1,61 @@
 {
- "son_kontrol": "2026-12-02T21:48:19+03:00",
- "son_degisiklik": "2026-11-11T23:02:15+03:00",
- "guncelleme": "2026-12-02T21:48:19+03:00",
+ "son_kontrol": "2026-12-09T05:00:06+03:00",
+ "son_degisiklik": "2026-12-09T05:00:06+03:00",
+ "guncelleme": "2026-12-09T05:00:06+03:00",
  "kaynaklar": {
   "sehirhatlari-maltepe": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
+   "durum": "ok",
    "sefer": 152,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
-   "son_basari": "2026-11-14T00:09:30+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "sehirhatlari-bostanci": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/bostanci-adalar-ring-hatti-770",
+   "durum": "ok",
    "sefer": 133,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/bostanci-adalar-ring-hatti-770",
-   "son_basari": "2026-11-14T00:09:30+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "sehirhatlari-kabatas": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/kabatasadalar-177",
+   "durum": "ok",
    "sefer": 542,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/kabatasadalar-177",
-   "son_basari": "2026-11-14T00:09:30+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "mavimarmara-bostanci-buyukada": {
    "durum": "ok",
    "sefer": 23,
    "url": "https://mavimarmara.net/tarifeler/bostanci-buyukada/",
-   "son_basari": "2026-12-02T21:48:19+03:00"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "mavimarmara-buyukada-bostanci": {
    "durum": "ok",
    "sefer": 24,
    "url": "https://mavimarmara.net/tarifeler/buyukada-bostanci/",
-   "son_basari": "2026-12-02T21:48:19+03:00"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "mavimarmara-kabatas-buyukada": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/kabatas-buyukada/",
-   "son_basari": "2026-12-02T21:48:19+03:00"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "mavimarmara-buyukada-kabatas": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/buyukada-kabatas/",
-   "son_basari": "2026-12-02T21:48:19+03:00"
+   "son_basari": "2026-12-09T05:00:06+03:00"
   },
   "prenstur": {
    "durum": "ok",
    "sefer": 114,
    "url": "https://www.prenstur.net/index3e95.html?option=com_content&view=article&id=75&Itemid=477",
-   "son_basari": "2026-12-02T21:48:19+03:00",
+   "son_basari": "2026-12-09T05:00:06+03:00",
    "degisti": true,
    "uyari": "Prenstur tarifesi değişti: 2026-2027-kis-tarifesi.jpeg aynı adla güncellenmiş (sha256 farklı)"
   },
   "tatiller": {
    "durum": "ok",
-   "son_basari": "2026-12-02T21:48:19+03:00",
+   "son_basari": "2026-12-09T05:00:06+03:00",
    "sefer": 27,
    "url": "https://date.nager.at/api/v3/PublicHolidays/2026/TR"
   }
@@ -4119,8 +4113,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Burgazada",
    "varis_iskele": "Büyükada",
-   "kalkis": "07:20",
-   "varis": "07:50",
+   "kalkis": "07:10",
+   "varis": "07:40",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -4569,8 +4563,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Burgazada",
    "varis_iskele": "Heybeliada",
-   "kalkis": "07:20",
-   "varis": "07:35",
+   "kalkis": "07:10",
+   "varis": "07:25",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -5999,8 +5993,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Burgazada",
    "varis_iskele": "Maltepe",
-   "kalkis": "07:20",
-   "varis": "08:10",
+   "kalkis": "07:10",
+   "varis": "08:00",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -7005,8 +6999,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Büyükada",
    "varis_iskele": "Heybeliada",
-   "kalkis": "08:40",
-   "varis": "08:55",
+   "kalkis": "08:30",
+   "varis": "08:45",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -8708,8 +8702,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Büyükada",
    "varis_iskele": "Maltepe",
-   "kalkis": "07:50",
-   "varis": "08:10",
+   "kalkis": "07:40",
+   "varis": "08:00",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -9673,8 +9667,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Heybeliada",
    "varis_iskele": "Büyükada",
-   "kalkis": "07:35",
-   "varis": "07:50",
+   "kalkis": "07:25",
+   "varis": "07:40",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -11414,8 +11408,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Heybeliada",
    "varis_iskele": "Maltepe",
-   "kalkis": "07:35",
-   "varis": "08:10",
+   "kalkis": "07:25",
+   "varis": "08:00",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -14477,8 +14471,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Kınalıada",
    "varis_iskele": "Burgazada",
-   "kalkis": "07:05",
-   "varis": "07:20",
+   "kalkis": "06:55",
+   "varis": "07:10",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -14901,8 +14895,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Kınalıada",
    "varis_iskele": "Büyükada",
-   "kalkis": "07:05",
-   "varis": "07:50",
+   "kalkis": "06:55",
+   "varis": "07:40",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -15379,8 +15373,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Kınalıada",
    "varis_iskele": "Heybeliada",
-   "kalkis": "07:05",
-   "varis": "07:35",
+   "kalkis": "06:55",
+   "varis": "07:25",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -16387,8 +16381,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Kınalıada",
    "varis_iskele": "Maltepe",
-   "kalkis": "07:05",
-   "varis": "08:10",
+   "kalkis": "06:55",
+   "varis": "08:00",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -16594,8 +16588,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Maltepe",
    "varis_iskele": "Büyükada",
-   "kalkis": "08:20",
-   "varis": "08:40",
+   "kalkis": "08:10",
+   "varis": "08:30",
    "gunler": [
     "hafta_ici",
     "cumartesi"
@@ -16834,8 +16828,8 @@
    "firma": "Şehir Hatları",
    "kalkis_iskele": "Maltepe",
    "varis_iskele": "Heybeliada",
-   "kalkis": "08:20",
-   "varis": "08:55",
+   "kalkis": "08:10",
+   "varis": "08:45",
    "gunler": [
     "hafta_ici",
     "cumartesi"
