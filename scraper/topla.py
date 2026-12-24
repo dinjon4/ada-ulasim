@@ -1,8 +1,9 @@
-"""Adalar (Kinaliada, Burgazada, Heybeliada, Buyukada) vapur/motor seferlerini toplayip data/seferler.json uretir.
+"""Adalar ve merkez iskeleleri icin vapur/motor seferlerini toplayip data/seferler.json uretir.
 
-Bir sefer kaydi, bir ucu ada olan her (kalkis, varis) cifti icin tutulur: ada<->kara (Maltepe, Bostanci,
-Kartal, Kadikoy, Kabatas) ve adalar arasi. Yon uygulamada secili adaya gore hesaplanir; "yon" alani
-yalniz uyumluluk icin Buyukada'ya gore yazilir (adadan/adaya) ya da adalar arasi seferde "adalar_arasi".
+Adalar arasi, ada<->kara (Maltepe, Bostanci, Kartal, Kadikoy, Kabatas, Besiktas) ve
+Besiktas, Kabatas, Karakoy arasindaki her (kalkis, varis) cifti icin kayit tutulur.
+Yon uygulamada secili adaya gore hesaplanir; "yon" uyumluluk icin Buyukada'ya gore
+adadan/adaya, adalar arasinda adalar_arasi, merkez iskeleleri arasinda kara olur.
 
 Kaynaklar: Şehir Hatları (HTML tablolar), Mavi Marmara (HTML tablo), Prenstur (elle girilmis
 data/prenstur.json + resim degisti mi kontrolu). Her kaynak ayri ayri basarisiz olabilir;
@@ -27,11 +28,16 @@ VERI = KOK / "data"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
       "(KHTML, like Gecko) Version/17.0 Safari/605.1.15")
 
-SH_TABAN = "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/"
+SH_TABAN = "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/"
 SH_SAYFALAR = {
-    "sehirhatlari-maltepe": SH_TABAN + "maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
-    "sehirhatlari-bostanci": SH_TABAN + "bostanci-adalar-ring-hatti-770",
-    "sehirhatlari-kabatas": SH_TABAN + "kabatasadalar-177",
+    "sehirhatlari-maltepe": SH_TABAN + "adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
+    "sehirhatlari-bostanci": SH_TABAN + "adalar-hatlari/bostanci-adalar-ring-hatti-770",
+    "sehirhatlari-kabatas": SH_TABAN + "adalar-hatlari/kabatasadalar-177",
+    "sehirhatlari-besiktas": SH_TABAN + "adalar-hatlari/adalar-besiktas-769",
+    "sehirhatlari-merkez-halic": SH_TABAN + "istanbul-ici-hatlar/besiktas-halic-hatti-2019",
+    "sehirhatlari-merkez-cengelkoy": SH_TABAN + "istanbul-ici-hatlar/cengelkoy-kuzguncuk-besiktas-kabatas-hatti-2021",
+    "sehirhatlari-merkez-kucuksu": SH_TABAN + "bogaz-hatlari/kucuksu-besiktas-kabatas-169",
+    "sehirhatlari-merkez-moda": SH_TABAN + "istanbul-ici-hatlar/bostanci-moda-karakoy-kabatas-hatti-2024",
 }
 MM_TABAN = "https://mavimarmara.net/tarifeler/"
 MM_SAYFALAR = {
@@ -46,8 +52,8 @@ TATIL_URL = "https://date.nager.at/api/v3/PublicHolidays/{yil}/TR"
 
 ADA = "Büyükada"  # yalniz "yon" uyumluluk alani ve Mavi Marmara/Prenstur turetmeleri icin
 ADALAR = ["Kınalıada", "Burgazada", "Heybeliada", "Büyükada"]
-# Eminönü yalniz ara_durak olarak geciyor (kendi sefer kaydi yok), bu yuzden burada degil
-ILGILI = {"Maltepe", "Bostancı", "Kartal", "Kadıköy", "Kabataş"}
+ILGILI = {"Maltepe", "Bostancı", "Kartal", "Kadıköy", "Kabataş", "Beşiktaş"}
+MERKEZ = {"Beşiktaş", "Kabataş", "Karaköy"}
 HEPSI = ["hafta_ici", "cumartesi", "pazar"]
 HAFTA_ICI_CT = ["hafta_ici", "cumartesi"]
 # Hizmet gunu modeli: gece yarisini gecen saatler 24+ yazilir ("24:35"), gunler tablonun kendisinden gelir
@@ -82,6 +88,8 @@ def hh_mm(s):
 def kayit(firma, kalkis_iskele, varis_iskele, kalkis, varis, gunler, not_="", kaynak="", ara_durak=()):
     if kalkis_iskele in ADALAR and varis_iskele in ADALAR:
         yon = "adalar_arasi"
+    elif kalkis_iskele not in ADALAR and varis_iskele not in ADALAR:
+        yon = "kara"
     else:
         yon = "adadan" if kalkis_iskele == ADA else "adaya"  # eski uyumluluk (Buyukada'ya gore)
     return {"firma": firma, "kalkis_iskele": kalkis_iskele, "varis_iskele": varis_iskele,
@@ -93,7 +101,9 @@ def tekille(seferler):
     """Ayni sefer birden fazla tabloda cikarsa gunleri birlestirir."""
     cikti = {}
     for s in seferler:
-        k = (s["firma"], s["kalkis_iskele"], s["varis_iskele"], s["kalkis"], s["varis"], s["not"])
+        k = (s["firma"], s["kalkis_iskele"], s["varis_iskele"], s["kalkis"], s["varis"])
+        if s["yon"] != "kara":
+            k += (s["not"],)
         if k in cikti:
             cikti[k]["gunler"] = [g for g in HEPSI if g in set(cikti[k]["gunler"]) | set(s["gunler"])]
         else:
@@ -104,35 +114,69 @@ def tekille(seferler):
 # ---------- Şehir Hatları ----------
 
 def sh_gunler(baslik):
-    """Tablo basligindan gun tipi. Donus: (gunler, yildiz_hafta_ici_mi)."""
-    b = baslik.upper()
-    if "YAPILMAZ" in b:           # "Her gün * Pazar ve Resmi Tatil Günleri Yapılmaz"
-        return HEPSI, True        # yildizli saatler pazar/tatilde yok
-    if "PAZAR" in b:
-        return ["pazar"], False
-    if "HAFTA" in b:
-        return HAFTA_ICI_CT, False
-    return HEPSI, False
+    """Baslik ve her yildiz isareti icin gecerli gunleri dondurur."""
+    b = " ".join(_tr_buyuk(baslik).replace(",", " ").split())
+    b = b.replace("RESMİ TATİL", "TATİL").replace("RESMI TATİL", "TATİL")
+    parcalar = re.split(r"(\*+)", b)
+    hafta_ici = ["hafta_ici"]
+    pazar = ["pazar"]
+    basliklar = {
+        "HER GÜN": HEPSI, "HERGÜN": HEPSI,
+        "HAFTA İÇİ": hafta_ici, "SADECE HAFTA İÇİ": hafta_ici,
+        "SADECE HAFTA İÇİ CUMARTESİ PAZAR VE TATİL GÜNLERİ YAPILMAZ": hafta_ici,
+        "HAFTA İÇİ VE CUMARTESİ": HAFTA_ICI_CT,
+        "HAFTA İÇİ VE CUMARTESİ GÜNLERİ": HAFTA_ICI_CT,
+        "CUMARTESİ PAZAR VE TATİL GÜNLERİ": ["cumartesi", "pazar"],
+        "CUMARTESİ PAZAR": ["cumartesi", "pazar"],
+        "CUMARTESİ VE PAZAR": ["cumartesi", "pazar"],
+        "PAZAR": pazar, "PAZAR VE TATİL GÜNLERİ": pazar,
+        "SADECE PAZAR VE TATİL GÜNLERİ": pazar,
+    }
+    dipnotlar = {
+        "PAZAR VE TATİL GÜNLERİ YAPILMAZ": HAFTA_ICI_CT,
+        "SADECE PAZAR VE TATİL GÜNLERİ YAPILIR": pazar,
+        "CUMARTESİ PAZAR VE TATİL GÜNLERİ YAPILMAZ": hafta_ici,
+    }
+    ana = parcalar[0].strip().rstrip(".")
+    if ana not in basliklar:
+        raise ValueError(f"taninmayan gun basligi: {baslik}")
+    kurallar = {"": basliklar[ana]}
+    for isaret, not_ in zip(parcalar[1::2], parcalar[2::2]):
+        n = not_.strip().rstrip(".")
+        if isaret not in ("*", "**") or isaret in kurallar or n not in dipnotlar:
+            raise ValueError(f"taninmayan dipnot: {isaret} {not_}")
+        kurallar[isaret] = [g for g in kurallar[""] if g in dipnotlar[n]]
+    return kurallar
 
 
 def sehirhatlari(url, kaynak="sehirhatlari"):
     soup = BeautifulSoup(indir(url).text, "html.parser")
     seferler = []
+    adlar = dict(_ISKELE_ADLARI)
+    if kaynak == "sehirhatlari-kabatas":
+        adlar["EMİNÖNÜ"] = "Eminönü"  # eski hatta yalniz ara durak
     tablolar = soup.find_all("table")
     if not tablolar:
         raise ValueError("tablo bulunamadi")
     for tablo in tablolar:
-        baslik = tablo.select_one("td.table-head")
-        gunler, yildiz_kurali = sh_gunler(baslik.get_text(" ", strip=True) if baslik else "")
-        duraklar = [th.get_text(strip=True) for th in tablo.find_all("th")]
+        baslik = tablo.select_one("td.table-head") or tablo.select_one("th.table-head")
+        kurallar = sh_gunler(baslik.get_text(" ", strip=True) if baslik else "")
+        satir = tablo.select_one("tr.table-head-text")
+        sutunlar = (satir.find_all("th") or satir.find_all("td")) if satir else tablo.find_all("th")
+        duraklar = [adlar.get(_tr_buyuk(c.get_text(strip=True))) for c in sutunlar]
         onceki_ilk = None
         ofset = 0
         for satir in tablo.select("tr.hours-tr"):
             hucreler = [c.get_text(" ", strip=True) for c in satir.find_all("td")]
             if len(hucreler) != len(duraklar):
                 continue
-            saatler = [hh_mm(h) for h in hucreler]
-            yildizli = ["*" in h for h in hucreler]
+            saatler = [None if h.startswith("(") else hh_mm(h) for h in hucreler]
+            gunler = []
+            for h, saat in zip(hucreler, saatler):
+                isaret = "*" * h.count("*") if saat else ""
+                if isaret not in kurallar:
+                    raise ValueError(f"aciklamasiz dipnot: {h}")
+                gunler.append(kurallar[isaret])
             ilk = next((saat_dk(s) for s in saatler if s), None)
             if ilk is None:
                 continue
@@ -158,14 +202,15 @@ def sehirhatlari(url, kaynak="sehirhatlari"):
                     a, b = duraklar[i], duraklar[j]
                     if saatler[i] is None or saatler[j] is None:
                         continue
-                    if not ((a in ADALAR and (b in ADALAR or b in ILGILI)) or (b in ADALAR and a in ILGILI)):
+                    if not ((a in ADALAR and (b in ADALAR or b in ILGILI)) or (b in ADALAR and a in ILGILI)
+                            or (a in MERKEZ and b in MERKEZ)):
                         continue
-                    g = list(gunler)
-                    if yildiz_kurali and (yildizli[i] or yildizli[j]):
-                        g = HAFTA_ICI_CT
+                    g = [gun for gun in gunler[i] if gun in gunler[j]]
+                    if not g:
+                        continue
                     seferler.append(kayit("Şehir Hatları", a, b, hh_mm_24(saatler[i], gun_ofset[i]),
                                           hh_mm_24(saatler[j], gun_ofset[j]), g, "", kaynak,
-                                          ara_durak=[duraklar[m] for m in range(i + 1, j) if saatler[m]]))
+                                          ara_durak=[duraklar[m] for m in range(i + 1, j) if saatler[m] and duraklar[m]]))
     return tekille(seferler)
 
 
@@ -193,8 +238,7 @@ def mm_ara_durak(not_, kalkis_iskele, varis_iskele):
     return [_iskele_adi(p) for p in parcalar if p != kalk]
 
 
-_ISKELE_ADLARI = {_tr_buyuk(a): a for a in ("Heybeliada", "Büyükada", "Burgazada", "Kınalıada", "Bostancı",
-                                            "Kabataş", "Maltepe", "Kartal", "Kadıköy")}
+_ISKELE_ADLARI = {_tr_buyuk(a): a for a in set(ADALAR) | ILGILI | MERKEZ}
 
 
 def _iskele_adi(p):
@@ -385,6 +429,8 @@ def main():
                                  "url": TATIL_URL.format(yil=simdi.year), "not": "önceki veri kullanılıyor"}
         hatalar.append(f"tatiller: {type(e).__name__}: {e}")
 
+    merkez = tekille(s for s in tum if s["yon"] == "kara")
+    tum = [s for s in tum if s["yon"] != "kara"] + merkez
     tum.sort(key=lambda s: (s["firma"], s["kalkis_iskele"], s["varis_iskele"], s["kalkis"]))
     simdi_s = simdi.isoformat(timespec="seconds")
     icerik = {

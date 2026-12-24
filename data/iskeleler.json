@@ -286,6 +286,82 @@
      ]
     }
    }
+  },
+  "Beşiktaş": {
+   "kara": true,
+   "noktalar": {
+    "Şehir Hatları": {
+     "ad": "Beşiktaş vapur iskelesi",
+     "lat": 41.040039,
+     "lng": 29.005581,
+     "osm": "way/415337536",
+     "osm_adi": "Beşiktaş - Kadıköy İskelesi",
+     "belirsiz": true,
+     "not": "OSM'de 'Beşiktaş - Kadıköy İskelesi'; Adalar hattının bu iskeleden kalktığı doğrulanmadı",
+     "otopark": [
+      {
+       "ad": "Otopark (adsız)",
+       "lat": 41.042237,
+       "lng": 29.003929,
+       "mesafe_m": 281,
+       "isletmeci": null,
+       "ucret": null,
+       "tur": null,
+       "kapasite": null,
+       "osm": "way/249944117"
+      },
+      {
+       "ad": "Sinanpaşa Otopark",
+       "lat": 41.042592,
+       "lng": 29.003189,
+       "mesafe_m": 348,
+       "isletmeci": null,
+       "ucret": null,
+       "tur": null,
+       "kapasite": null,
+       "osm": "way/249944118"
+      }
+     ]
+    }
+   }
+  },
+  "Karaköy": {
+   "kara": true,
+   "noktalar": {
+    "Şehir Hatları": {
+     "ad": "Karaköy vapur iskelesi",
+     "lat": 41.021431,
+     "lng": 28.976731,
+     "osm": "way/52089506",
+     "osm_adi": "Karaköy İskelesi",
+     "belirsiz": false,
+     "not": "OSM'de 'Karaköy İskelesi'",
+     "otopark": [
+      {
+       "ad": "İspark",
+       "lat": 41.023168,
+       "lng": 28.975239,
+       "mesafe_m": 230,
+       "isletmeci": "İSPARK",
+       "ucret": "ücretli",
+       "tur": null,
+       "kapasite": "15",
+       "osm": "node/3132623506"
+      },
+      {
+       "ad": "İSPARK Beyoğlu Balıkçılar Önü",
+       "lat": 41.022021,
+       "lng": 28.973926,
+       "mesafe_m": 244,
+       "isletmeci": "İSPARK",
+       "ucret": "ücretli",
+       "tur": "surface",
+       "kapasite": null,
+       "osm": "way/792170066"
+      }
+     ]
+    }
+   }
   }
  }
 }

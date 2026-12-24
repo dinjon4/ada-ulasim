@@ -5,7 +5,7 @@
 const ADALAR = ["Kınalıada", "Burgazada", "Heybeliada", "Büyükada"];
 const VARSAYILAN_ADA = "Büyükada";
 const ANA_ISKELELER = ["Maltepe", "Bostancı", "Kartal"];
-const KARA_DIGER = ["Kadıköy", "Kabataş"];
+const KARA_DIGER = ["Kadıköy", "Kabataş", "Beşiktaş"];
 const FIRMA_SINIF = { "Şehir Hatları": "f-sh", "Mavi Marmara": "f-mm", "Prenstur": "f-pt" };
 const KAYNAK_AD = { sehirhatlari: "Şehir Hatları", mavimarmara: "Mavi Marmara", prenstur: "Prenstur", tatiller: "Tatil listesi" };
 const RESMI_LINKLER = [

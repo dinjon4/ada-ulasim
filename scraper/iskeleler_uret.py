@@ -58,6 +58,13 @@ NOKTALAR = {
         "Şehir Hatları": ("node", 583523020, "Kadıköy iskelesi (Adalar hattı durağı)", False,
                           "OSM'de Şehir Hatları Kabataş-Adalar hattının Kadıköy durağı"),
     }},
+    "Beşiktaş": {"kara": True, "firmalar": {
+        "Şehir Hatları": ("way", 415337536, "Beşiktaş vapur iskelesi", True,
+                          "OSM'de 'Beşiktaş - Kadıköy İskelesi'; Adalar hattının bu iskeleden kalktığı doğrulanmadı"),
+    }},
+    "Karaköy": {"kara": True, "firmalar": {
+        "Şehir Hatları": ("way", 52089506, "Karaköy vapur iskelesi", False, "OSM'de 'Karaköy İskelesi'"),
+    }},
     "Kabataş": {"kara": True, "firmalar": {
         "Şehir Hatları": ("way", 1383311663, "Kabataş iskelesi", False, "OSM wikipedia=tr:Kabataş İskelesi"),
         "Mavi Marmara": ("way", 225470894, "Kabataş - Kadıköy motor iskelesi", True,

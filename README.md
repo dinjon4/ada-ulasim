@@ -10,7 +10,7 @@ Resmi değildir; sefer öncesi firmayı kontrol edin.
 - Ön yüz (`index.html`, `app.js`, `style.css`) çerçevesiz statik dosyalardır; saat hesabı cihazda, İstanbul saatine göre yapılır.
 - Bir kaynak çekilemezse veya 0 sefer dönerse o kaynağın eski seferleri korunur, `data/hatalar.txt` yazılır ve Actions bir GitHub Issue açar.
 - Resmi tatiller https://date.nager.at üzerinden alınır; tatil günleri Pazar gibi sayılır.
-- `data/seferler.json`: her kayıt bir (kalkış, varış) çiftidir; bir ucu ada, öteki ucu ada ya da kara iskelesidir (Maltepe, Bostancı, Kartal, Kadıköy, Kabataş). Yön (adadan/adaya) uygulamada seçili adaya göre hesaplanır; `yon` alanı yalnız uyumluluk içindir (Büyükada'ya göre, adalar arası seferde `adalar_arasi`). Mavi Marmara'nın Büyükada/Bostancı sayfalarından Heybeliada kayıtları, Prenstur'dan Kartal↔Heybeliada kayıtları (ara durak Büyükada) türetilir.
+- `data/seferler.json`: Adalar arası seferler, adalarla Maltepe, Bostancı, Kartal, Kadıköy, Kabataş ve Beşiktaş arasındaki seferler ve Beşiktaş, Kabataş, Karaköy arasındaki seferler kalkış ve varış çiftleri olarak kaydedilir. Yön (adadan/adaya) uygulamada seçili adaya göre hesaplanır; `yon` alanı yalnız uyumluluk içindir (Büyükada'ya göre, adalar arası seferde `adalar_arasi`, iki kara iskelesi arasında `kara`). Mavi Marmara'nın Büyükada/Bostancı sayfalarından Heybeliada kayıtları, Prenstur'dan Kartal↔Heybeliada kayıtları (ara durak Büyükada) türetilir.
 - `data/iskeleler.json`: iskele koordinatları ve en yakın otoparklar (OpenStreetMap, `scraper/iskeleler_uret.py` ile üretilir). Yol tarifi düğmesi Google Maps'i açar.
 
 ## Kaynaklar
