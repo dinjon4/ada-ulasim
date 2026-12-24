@@ -1,65 +1,59 @@
 {
- "son_kontrol": "2026-12-23T06:48:48+03:00",
- "son_degisiklik": "2026-12-22T22:31:45+03:00",
- "guncelleme": "2026-12-23T06:48:48+03:00",
+ "son_kontrol": "2026-12-24T23:32:58+03:00",
+ "son_degisiklik": "2026-12-24T23:32:58+03:00",
+ "guncelleme": "2026-12-24T23:32:58+03:00",
  "kaynaklar": {
   "sehirhatlari-maltepe": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
+   "durum": "ok",
    "sefer": 152,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
-   "son_basari": "2026-12-23T05:00:06+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "sehirhatlari-bostanci": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/bostanci-adalar-ring-hatti-770",
+   "durum": "ok",
    "sefer": 133,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/bostanci-adalar-ring-hatti-770",
-   "son_basari": "2026-12-23T05:00:06+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "sehirhatlari-kabatas": {
-   "durum": "hata",
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/kabatasadalar-177",
+   "durum": "ok",
    "sefer": 542,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/kabatasadalar-177",
-   "son_basari": "2026-12-23T05:00:06+03:00",
-   "not": "önceki veri kullanılıyor"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "mavimarmara-bostanci-buyukada": {
    "durum": "ok",
    "sefer": 23,
    "url": "https://mavimarmara.net/tarifeler/bostanci-buyukada/",
-   "son_basari": "2026-12-23T06:48:48+03:00"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "mavimarmara-buyukada-bostanci": {
    "durum": "ok",
-   "sefer": 18,
+   "sefer": 24,
    "url": "https://mavimarmara.net/tarifeler/buyukada-bostanci/",
-   "son_basari": "2026-12-23T06:48:48+03:00"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "mavimarmara-kabatas-buyukada": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/kabatas-buyukada/",
-   "son_basari": "2026-12-23T06:48:48+03:00"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "mavimarmara-buyukada-kabatas": {
    "durum": "ok",
    "sefer": 2,
    "url": "https://mavimarmara.net/tarifeler/buyukada-kabatas/",
-   "son_basari": "2026-12-23T06:48:48+03:00"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "prenstur": {
    "durum": "ok",
    "sefer": 114,
    "url": "https://www.prenstur.net/index3e95.html?option=com_content&view=article&id=75&Itemid=477",
-   "son_basari": "2026-12-23T06:48:48+03:00"
+   "son_basari": "2026-12-24T23:32:58+03:00"
   },
   "tatiller": {
    "durum": "ok",
-   "son_basari": "2026-12-23T06:48:48+03:00",
+   "son_basari": "2026-12-24T23:32:58+03:00",
    "sefer": 27,
    "url": "https://date.nager.at/api/v3/PublicHolidays/2026/TR"
   }
@@ -79,7 +73,7 @@
     "cumartesi"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -97,7 +91,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -115,7 +109,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -131,7 +125,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -147,7 +141,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -165,7 +159,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -181,7 +175,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -197,7 +191,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -213,7 +207,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -231,7 +225,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -247,7 +241,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -265,7 +259,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -281,7 +275,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -297,7 +291,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -315,7 +309,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "BÜYÜKADA - HEYBELİADA",
+   "not": "Büyükada - Heybeliada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": []
   },
@@ -331,7 +325,7 @@
     "pazar"
    ],
    "yon": "adaya",
-   "not": "HEYBELİADA - BÜYÜKADA",
+   "not": "Heybeliada - Büyükada",
    "kaynak": "mavimarmara-bostanci-buyukada",
    "ara_durak": [
     "Heybeliada"
@@ -460,10 +454,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -477,7 +471,7 @@
     "cumartesi"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -493,7 +487,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -509,7 +503,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -525,10 +519,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -543,10 +537,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -561,7 +555,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -577,10 +571,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -595,10 +589,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -613,10 +607,10 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA-BOSTANCI",
+   "not": "Heybeliada - Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
-    "Heybeli̇ada-bostanci"
+    "Heybeliada"
    ]
   },
   {
@@ -631,7 +625,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -647,7 +641,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -663,7 +657,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -679,7 +673,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -695,7 +689,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -711,7 +705,7 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "DİREKT BOSTANCI",
+   "not": "Direkt Bostancı",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": []
   },
@@ -727,11 +721,107 @@
     "pazar"
    ],
    "yon": "adadan",
-   "not": "HEYBELİADA",
+   "not": "Heybeliada",
    "kaynak": "mavimarmara-buyukada-bostanci",
    "ara_durak": [
     "Heybeliada"
    ]
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "06:20",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "09:35",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "11:05",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "13:05",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "14:05",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
+  },
+  {
+   "firma": "Mavi Marmara",
+   "kalkis_iskele": "Büyükada",
+   "varis_iskele": "Heybeliada",
+   "kalkis": "15:20",
+   "varis": null,
+   "gunler": [
+    "hafta_ici",
+    "cumartesi",
+    "pazar"
+   ],
+   "yon": "adalar_arasi",
+   "not": "Bostancı seferi",
+   "kaynak": "mavimarmara-buyukada-bostanci",
+   "ara_durak": []
   },
   {
    "firma": "Mavi Marmara",

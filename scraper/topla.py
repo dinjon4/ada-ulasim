@@ -175,6 +175,10 @@ def _tr_buyuk(s):
     return s.replace("i", "İ").replace("ı", "I").upper()
 
 
+def _mm_parcalar(n):
+    return [p for p in map(str.strip, re.split(r"[-–—]", n)) if p]
+
+
 def mm_ara_durak(not_, kalkis_iskele, varis_iskele):
     """Guzergah notundan (orn. 'HEYBELİADA - BÜYÜKADA') varistan ONCE gelen iskeleler.
     Varis notta varsa ondan oncekiler; yoksa (orn. 'HEYBELİADA') kalkis/varis disindaki iskeleler.
@@ -183,7 +187,7 @@ def mm_ara_durak(not_, kalkis_iskele, varis_iskele):
     if not n.strip() or n.startswith("DİREKT"):
         return []
     kalk, var = _tr_buyuk(kalkis_iskele), _tr_buyuk(varis_iskele)
-    parcalar = [p.strip() for p in n.split(" - ") if p.strip()]
+    parcalar = _mm_parcalar(n)
     if var in parcalar:
         parcalar = parcalar[:parcalar.index(var)]
     return [_iskele_adi(p) for p in parcalar if p != kalk]
@@ -194,7 +198,12 @@ _ISKELE_ADLARI = {_tr_buyuk(a): a for a in ("Heybeliada", "Büyükada", "Burgaza
 
 
 def _iskele_adi(p):
-    return _ISKELE_ADLARI.get(p, p.capitalize())
+    return _ISKELE_ADLARI.get(p, _tr_buyuk(p[:1]) + p[1:].replace("İ", "i").replace("I", "ı").lower())
+
+
+def _mm_not(not_):
+    return " - ".join(" ".join(_iskele_adi(w) for w in p.split())
+                      for p in _mm_parcalar(_tr_buyuk(not_)))
 
 
 def mm_heybeli_turet(seferler):
@@ -239,7 +248,7 @@ def mavimarmara(url, kalkis_iskele, varis_iskele, kaynak="mavimarmara"):
         else:
             varis, not_ = None, h[1]
         seferler.append(kayit("Mavi Marmara", kalkis_iskele, varis_iskele, kalkis, varis,
-                              HAFTA_ICI_CT if yildizli else HEPSI, not_, kaynak,
+                              HAFTA_ICI_CT if yildizli else HEPSI, _mm_not(not_), kaynak,
                               ara_durak=mm_ara_durak(not_, kalkis_iskele, varis_iskele)))
     return mm_heybeli_turet(tekille(seferler))
 
