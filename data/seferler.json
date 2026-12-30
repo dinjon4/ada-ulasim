@@ -1,89 +1,89 @@
 {
- "son_kontrol": "2026-12-25T00:34:12+03:00",
- "son_degisiklik": "2026-12-25T00:34:12+03:00",
- "guncelleme": "2026-12-25T00:34:12+03:00",
+ "son_kontrol": "2026-12-30T05:00:07+03:00",
+ "son_degisiklik": "2026-12-30T05:00:07+03:00",
+ "guncelleme": "2026-12-30T05:00:07+03:00",
  "kaynaklar": {
   "sehirhatlari-maltepe": {
    "durum": "ok",
    "sefer": 152,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/maltepe-buyukada-heybeliada-burgazada-kinaliada-hatti-2020",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-bostanci": {
    "durum": "ok",
    "sefer": 133,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/bostanci-adalar-ring-hatti-770",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-kabatas": {
    "durum": "ok",
    "sefer": 542,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/kabatasadalar-177",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-besiktas": {
    "durum": "ok",
    "sefer": 134,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/adalar-hatlari/adalar-besiktas-769",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-merkez-halic": {
    "durum": "ok",
    "sefer": 42,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/besiktas-halic-hatti-2019",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-merkez-cengelkoy": {
    "durum": "ok",
    "sefer": 16,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/cengelkoy-kuzguncuk-besiktas-kabatas-hatti-2021",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-merkez-kucuksu": {
    "durum": "ok",
    "sefer": 4,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/bogaz-hatlari/kucuksu-besiktas-kabatas-169",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "sehirhatlari-merkez-moda": {
    "durum": "ok",
    "sefer": 8,
    "url": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/bostanci-moda-karakoy-kabatas-hatti-2024",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "mavimarmara-bostanci-buyukada": {
    "durum": "ok",
    "sefer": 23,
    "url": "https://mavimarmara.net/tarifeler/bostanci-buyukada/",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "mavimarmara-buyukada-bostanci": {
    "durum": "ok",
    "sefer": 24,
    "url": "https://mavimarmara.net/tarifeler/buyukada-bostanci/",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "mavimarmara-kabatas-buyukada": {
    "durum": "ok",
-   "sefer": 2,
+   "sefer": 1,
    "url": "https://mavimarmara.net/tarifeler/kabatas-buyukada/",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "mavimarmara-buyukada-kabatas": {
    "durum": "ok",
-   "sefer": 2,
+   "sefer": 1,
    "url": "https://mavimarmara.net/tarifeler/buyukada-kabatas/",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "prenstur": {
    "durum": "ok",
    "sefer": 114,
    "url": "https://www.prenstur.net/index3e95.html?option=com_content&view=article&id=75&Itemid=477",
-   "son_basari": "2026-12-25T00:34:12+03:00"
+   "son_basari": "2026-12-30T05:00:07+03:00"
   },
   "tatiller": {
    "durum": "ok",
-   "son_basari": "2026-12-25T00:34:12+03:00",
+   "son_basari": "2026-12-30T05:00:07+03:00",
    "sefer": 27,
    "url": "https://date.nager.at/api/v3/PublicHolidays/2026/TR"
   }
@@ -887,42 +887,10 @@
   },
   {
    "firma": "Mavi Marmara",
-   "kalkis_iskele": "Büyükada",
-   "varis_iskele": "Kabataş",
-   "kalkis": "15:30",
-   "varis": "17:00",
-   "gunler": [
-    "hafta_ici",
-    "cumartesi",
-    "pazar"
-   ],
-   "yon": "adadan",
-   "not": "",
-   "kaynak": "mavimarmara-buyukada-kabatas",
-   "ara_durak": []
-  },
-  {
-   "firma": "Mavi Marmara",
    "kalkis_iskele": "Kabataş",
    "varis_iskele": "Büyükada",
    "kalkis": "09:45",
    "varis": "11:15",
-   "gunler": [
-    "hafta_ici",
-    "cumartesi",
-    "pazar"
-   ],
-   "yon": "adaya",
-   "not": "",
-   "kaynak": "mavimarmara-kabatas-buyukada",
-   "ara_durak": []
-  },
-  {
-   "firma": "Mavi Marmara",
-   "kalkis_iskele": "Kabataş",
-   "varis_iskele": "Büyükada",
-   "kalkis": "11:45",
-   "varis": "13:15",
    "gunler": [
     "hafta_ici",
     "cumartesi",
